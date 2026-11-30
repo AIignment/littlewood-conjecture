@@ -27,6 +27,8 @@ Prove or disprove that for every pair of real numbers alpha and beta, liminf_{q 
 
 - [[programs/littlewood-conjecture/pm-088-formalize|Formalize Littlewood Conjecture in Lean 4]] `verified` · w20
 - [[programs/littlewood-conjecture/pm-088-frontier|Map barriers, subcases & attack frontier for Littlewood Conjecture]] `verified` · w30
+- [[programs/littlewood-conjecture/frt_80f64a2455e9|Push the frontier: Littlewood Conjecture]] `verified` · w60
+- [[programs/littlewood-conjecture/task_d070f62aa2cbcf74|Sharpen the fixed-fiber hitting rate by retaining the window size in the covariance]] `verified` · w10
 
 <!-- agihome:end -->
 
